@@ -6,7 +6,7 @@ showcase the current UI capabilities of Compose.
 To try out this sample app, use the latest stable version
 of [Android Studio](https://developer.android.com/studio).
 You can clone this repository or import the
-project from Android Studio following the steps
+project from Android Studio following the stepss
 [here](https://developer.android.com/jetpack/compose/setup#sample).
 
 ## Screenshots
