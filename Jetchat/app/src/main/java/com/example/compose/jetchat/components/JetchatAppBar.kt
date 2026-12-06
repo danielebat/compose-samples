@@ -72,7 +72,7 @@ fun JetchatAppBar(
 @Composable
 fun JetchatAppBarPreview() {
     JetchatTheme {
-        JetchatAppBar(title = { Text("Preview!") })
+        JetchatAppBar(title = { Text("Previewww!") })
     }
 }
 
