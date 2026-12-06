@@ -124,7 +124,7 @@ private fun RectangleButtonPreview() {
         JetsnackButton(
             onClick = {}, shape = RectangleShape,
         ) {
-            Text(text = "Demooo")
+            Text(text = "Demo")
         }
     }
 }
