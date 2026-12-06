@@ -110,7 +110,7 @@ private val ButtonShape = RoundedCornerShape(percent = 50)
 private fun ButtonPreview() {
     JetsnackTheme {
         JetsnackButton(onClick = {}) {
-            Text(text = "Demo")
+            Text(text = "Demoo")
         }
     }
 }
