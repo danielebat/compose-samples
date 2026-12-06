@@ -84,7 +84,7 @@ fun JetchatDrawerContent(selectedKey: NavKey, onNavigate: (NavKey) -> Unit) {
         DividerItem(modifier = Modifier.padding(horizontal = 28.dp))
         DrawerItemHeader("Recent Profiles")
         ProfileItem("Ali Conors (you)", meProfile.photo, Profile(meProfile.userId), selectedKey, onNavigate)
-        ProfileItem("Taylor Brooks", colleagueProfile.photo, Profile(colleagueProfile.userId), selectedKey, onNavigate)
+        ProfileItem("Taylor Brooks BB", colleagueProfile.photo, Profile(colleagueProfile.userId), selectedKey, onNavigate)
         if (widgetAddingIsSupported(LocalContext.current)) {
             DividerItem(modifier = Modifier.padding(horizontal = 28.dp))
             DrawerItemHeader("Settings")
